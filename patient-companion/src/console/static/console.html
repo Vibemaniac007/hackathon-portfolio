@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Companion Console</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M7 12h10"/></svg>Companion Console</span>
+    <span class="pill">KettyBot · CT escort demo</span>
+    <span class="pill dot" id="statePill">Idle</span>
+    <span class="spacer"></span>
+    <span class="pill dot green" id="livePill">Live</span>
+    <a href="/patient" target="_blank" rel="noopener">Open patient screen ↗</a>
+  </header>
+  <div id="banner"></div>
+  <div id="alarm"></div>
+
+  <div class="grid">
+    <div class="col">
+      <section class="card">
+        <div class="card-head"><span class="label">CT appointments</span><span class="pill" id="apptDate"></span></div>
+        <div id="appointments"></div>
+      </section>
+      <section class="card">
+        <div class="card-head"><span class="label">Manual patient</span></div>
+        <form class="form" id="manual">
+          <input id="mId" placeholder="Patient ID (e.g. P-4471)" maxlength="32" autocomplete="off">
+          <input id="mName" placeholder="Name (e.g. Mr. Yilmaz)" maxlength="64" autocomplete="off">
+          <button class="btn primary block" id="mStart">Start escort</button>
+        </form>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card" id="patientCard"></section>
+      <section class="card">
+        <div class="card-head"><span class="label">Cameras</span><span class="pill dot" id="camPill">Idle</span></div>
+        <div class="cams">
+          <div class="cam" id="cam-front"></div>
+          <div class="cam" id="cam-rear"></div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="card-head"><span class="label">Patient tracking</span><span class="pill" id="viewPill">— in view</span></div>
+        <div class="metrics" id="metrics"></div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card">
+        <div class="card-head"><span class="label">Staff controls</span></div>
+        <div class="controls" id="controls"></div>
+      </section>
+      <section class="card">
+        <div class="card-head"><span class="label">Edge system</span><span class="pill green">On-device only</span></div>
+        <div class="kv" id="edge"></div>
+      </section>
+      <section class="card">
+        <div class="card-head"><span class="label">Activity</span><span class="muted" style="font-size:12.5px">RAM only</span></div>
+        <div class="log" id="log"></div>
+      </section>
+    </div>
+  </div>
+  <script src="/static/common.js"></script>
+  <script src="/static/console.js"></script>
+</body>
+</html>

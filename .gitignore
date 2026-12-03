@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+.venv/
+target/
+build/
+.dart_tool/
+
+# never commit: local data, biometrics, keys, model weights
+data/
+output/
+*.onnx
+*.pem
+*.keystore
+*.jks
+*.token
+*pairing*.json
+.env*

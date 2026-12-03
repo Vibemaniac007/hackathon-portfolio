@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: praxispulse
+      POSTGRES_USER: local_demo
+      POSTGRES_PASSWORD: ${LOCAL_POSTGRES_PASSWORD:?Set LOCAL_POSTGRES_PASSWORD in .env}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U local_demo -d praxispulse"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  backend:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/praxispulse
+      DB_USERNAME: local_demo
+      DB_PASSWORD: ${LOCAL_POSTGRES_PASSWORD:?Set LOCAL_POSTGRES_PASSWORD in .env}
+      # Local demo only. Never enable short passwords in a real deployment.
+      PRAXISPULSE_DEMO_ALLOW_SHORT_PASSWORDS: "true"
+    ports:
+      - "127.0.0.1:${LOCAL_HTTP_PORT:-8080}:8080"
+      - "${LOCAL_HTTP_HOST:-127.0.0.1}:${LOCAL_HTTP_PORT:-8080}:8080"
+
+volumes:
+  postgres-data:

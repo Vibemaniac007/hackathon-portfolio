@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient Companion</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="pscreen">
+    <header>
+      <span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M7 12h10"/></svg>Patient Companion</span>
+      <span class="clock" id="clock"></span>
+    </header>
+    <div class="route" id="route"></div>
+    <main id="main"></main>
+    <footer>
+      <span class="status" id="status">Connecting…</span>
+      <span style="display:flex;gap:12px;align-items:center">
+        <button class="btn" id="camera" title="Use this device's camera as the robot camera">📷 Use this camera</button>
+        <button class="btn" id="voice" title="Read messages aloud">🔈 Voice off</button>
+        <button class="help-btn" id="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5v.5"/></svg>I need help</button>
+      </span>
+    </footer>
+  </div>
+  <div class="selfview" id="selfview" hidden><canvas id="overlay"></canvas><span>Robot camera</span></div>
+  <video id="video" playsinline muted hidden></video>
+  <script src="/static/common.js"></script>
+  <script src="/static/patient.js"></script>
+</body>
+</html>
