@@ -1,13 +1,17 @@
 # Healthcare Hackathon Projects
 
-Two healthcare prototypes I built at hackathons in 2026, by **Anand Illiveettil Suresh**.
+Two healthcare prototypes from team hackathons I took part in during 2026. Maintained by **Anand Illiveettil Suresh**.
 
 | Project | What it is | Stack |
 |---|---|---|
 | [PraxisPulse](#praxispulse--crisis-communication-for-medical-practices) 🏆 | Crisis communication between a health authority and medical practices | Java 21, Quarkus, Flutter, vanilla JS, MapLibre |
 | [Patient Companion](#patient-companion--robot-escort-for-ct-patients) | Robot escort that recognises and follows CT patients, on-device | Python, OpenCV (YuNet, SFace), Android (Java) |
 
-> 🏆 **PraxisPulse won "Best Technical Solution"** at the Healthcare Hackathon Bayern 2026 (Munich, 26–28 November 2026).
+> 🏆 **Our team won "Best Technical Solution"** with PraxisPulse at the Healthcare Hackathon Bayern 2026 (Munich, 26–28 November 2026). I was a member of the team.
+
+![The team with the Best Technical Solution award](docs/photos/team-award.jpg)
+
+<p align="center"><img src="docs/photos/trophy.jpg" alt="Best Technical Solution trophy, Healthcare Hackathon Bayern München" width="520"></p>
 
 These are hackathon prototypes with fictional demo data. They are not medical devices, not production systems, and not affiliated with or endorsed by any organisation. PraxisPulse is a public renaming of the original challenge entry.
 
@@ -92,8 +96,8 @@ How to run, and what is simulated: [patient-companion/README.md](patient-compani
 
 ## What is deliberately not in this repository
 
-Face images and other collected data, keys, tokens, keystores, built APKs, model weights, slide decks, third-party documents and the robot vendor's interface files.
+Collected face images and other data, keys, tokens, keystores, built APKs, model weights, slide decks, third-party documents and the robot vendor's interface files.
 
 ## Licence
 
-[MIT](LICENSE). Third-party data and models keep their own licences.
+[MIT](LICENSE). Third-party data and models keep their own licences. The photos in `docs/photos` show real people and are **not** covered by the MIT licence.
