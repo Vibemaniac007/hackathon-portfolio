@@ -7,7 +7,7 @@ Two healthcare prototypes from two separate team hackathons I took part in durin
 | [PraxisPulse](#praxispulse--crisis-communication-for-medical-practices) 🏆 | Crisis communication between a health authority and medical practices | Java 21, Quarkus, Flutter, vanilla JS, MapLibre |
 | [Patient Companion](#patient-companion--robot-escort-for-ct-patients) | Robot escort that recognises and follows CT patients, on-device | Python, OpenCV (YuNet, SFace), Android (Java) |
 
-> 🏆 **Our team won "Best Technical Solution"** with PraxisPulse at the Healthcare Hackathon Bayern 2026 (Munich, 26–28 November 2026). I worked on the complete backend and frontend development ([details](#my-contribution-to-praxispulse)).
+> 🏆 **Our team won "Best Technical Solution"** with PraxisPulse at the [Healthcare Hackathon Bavaria 2026](https://www.bayern-innovativ.de/en/events-dates/health/detail/healthcare-hackathon-bavaria-hack-until-the-doctor-comes-november/), hosted by **Microsoft** (host and technical partner) at Microsoft Deutschland in Munich, 26–28 November 2026. I worked on the complete backend and frontend development ([details](#my-contribution-to-praxispulse)).
 
 ![The team with the Best Technical Solution award](docs/photos/team-award.jpg)
 
