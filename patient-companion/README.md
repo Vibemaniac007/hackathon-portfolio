@@ -1,6 +1,6 @@
 # Patient Companion
 
-Team 404 Patient Not Found, [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026).
+Team 404 Patient Not Found, [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026). I worked on the backend and frontend development.
 
 Robot escort prototype for CT patients: recognise (with consent), guide, follow, and alert staff when the patient is lost.
 

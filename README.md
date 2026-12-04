@@ -77,7 +77,7 @@ Backend tests: `cd praxispulse/backend && ./mvnw test`. Flutter app: see [praxis
 
 ## Patient Companion – robot escort for CT patients
 
-**Event.** Built by Team 404 Patient Not Found at the [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026), for the challenge "Smart robotic patient companion".
+**Event.** Built by Team 404 Patient Not Found at the [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026), for the challenge "Smart robotic patient companion". I worked on the backend and frontend development.
 
 **Problem.** Patients need guiding from reception to the changing room and the CT room, and staff need to know if one goes missing.
 
