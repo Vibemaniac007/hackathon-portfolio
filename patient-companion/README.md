@@ -1,6 +1,18 @@
 # Patient Companion
 
-Team 404 Patient Not Found, [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026). I worked on the backend and frontend development.
+Team 404 Patient Not Found, [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026).
+
+## My contribution
+
+Backend and frontend development within the team:
+
+- **Console server:** Dependency-light Python HTTP server with threaded camera workers, MJPEG video streams, a JSON state API and key-protected HTTPS access on the local network.
+- **Escort logic:** State machine covering consent, identification, staff confirm or reject (three attempts), guiding, patient-lost alarm and help requests.
+- **Perception:** On-device face detection (YuNet) and recognition (SFace) with OpenCV, using a cosine threshold plus a top-two margin, and frame-by-frame target following.
+- **Screens:** Staff console and patient screen in plain JavaScript, with browser camera capture and spoken prompts.
+- **Privacy and limits:** Face templates stay in memory and are deleted at trip end. Robot motion and the gateway are simulated.
+
+## Overview
 
 Robot escort prototype for CT patients: recognise (with consent), guide, follow, and alert staff when the patient is lost.
 
